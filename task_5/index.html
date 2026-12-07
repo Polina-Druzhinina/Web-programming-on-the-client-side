@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Список задач</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="todo-app">
+        <div class="todo-app__list">
+            <div class="todo-list__header">
+                <h3>Список задач</h3>
+                <button type="button" class="add">✚ Создать</button>
+            </div>
+            <ul class="todo-list" data-view="list">
+            </ul>
+        </div>
+        <div class="todo-app__form">
+            <h3>Карточка задачи</h3>
+            <form>
+                <label for="name">Задача</label>
+                <input type="text" name="name" id="name" placeholder="Описание задачи">
+                <p>
+                    <label>
+                        <input type="checkbox" name="priority">
+                        Высокий приоритет
+                        <span class="priority">ϟ</span>
+                    </label>
+                </p>
+                <button type="submit" class="save">
+                    Сохранить
+                </button>
+                <button type="button" class="cancel">Отменить</button>
+            </form>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

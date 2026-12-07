@@ -1,0 +1,110 @@
+body {
+    margin: 0 30px;
+    font-family: Arial, sans-serif;
+    background: #f8f8f8;
+    color: #777;
+}
+
+.todo-app {
+    display: flex;
+    align-items: flex-start;
+}
+
+.todo-app__list {
+    width: 50%;
+    min-height: 100vh;
+    background: white;
+}
+
+.todo-list__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 15px;
+}
+
+.todo-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.todo-list__item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 10px 15px;
+}
+
+.todo-list__item:nth-child(odd) {
+    background: #f2f2f2;
+}
+
+.todo-list__value {
+    flex: 1;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: #bbb;
+}
+
+.priority {
+    color: red;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.todo-app__form {
+    display: none;
+    position: fixed;
+    top: 65px;
+    right: 30px;
+    width: 46%;
+    padding: 30px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 0 5px #ddd;
+    box-sizing: border-box;
+}
+
+.todo-app__form h3 {
+    margin-top: 0;
+    color: #333;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 5px;
+    margin-top: 5px;
+    border: 1px solid #bbb;
+    box-sizing: border-box;
+}
+
+input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: gray;
+}
+
+button {
+    border: none;
+    background: none;
+    color: #777;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.save {
+    background: #3989e8;
+    color: white;
+    padding: 8px 30px;
+    border-radius: 20px;
+}
+
+.cancel {
+    border: 1px solid #999;
+    padding: 8px 30px;
+    border-radius: 20px;
+    margin-left: 10px;
+}
