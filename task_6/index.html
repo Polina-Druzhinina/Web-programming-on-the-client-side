@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Сапёр</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Сапёр</h1>
+    <p>Осталось мин: <span id="mineCount">20</span></p>
+    <table id="field"></table>
+    <p id="message"></p>
+    <button onclick="startGame()">Новая игра</button>
+    <div class="instructions">
+        <p>Левая кнопка мыши - открыть ячейку</p>
+        <p>Правая кнопка мыши - установить или убрать флаг</p>
+        <p>Стрелки на клавиатуре - перемещение по игровому полю</p>
+        <p>Enter или Пробел - открыть выбранную ячейку</p>
+        <p>Ctrl + Пробел - установить или убрать флаг</p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

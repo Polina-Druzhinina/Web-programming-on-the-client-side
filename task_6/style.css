@@ -1,0 +1,65 @@
+
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f2f2f2;
+}
+
+table {
+    border-collapse: collapse;
+    margin: 20px auto;
+}
+
+td {
+    width: 35px;
+    height: 35px;
+    border: 1px solid #888;
+    background-color: #cccccc;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    user-select: none;
+}
+
+td:hover {
+    background-color: #bbbbbb;
+}
+
+.open {
+    background-color: #eeeeee;
+    cursor: default;
+}
+
+.flag {
+    background-color: #ffe6a0;
+}
+
+.mine {
+    background-color: #ff7777;
+}
+
+.selected {
+    outline: 3px solid #3276df;
+    outline-offset: -3px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#message {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.instructions {
+    margin-top: 25px;
+    color: #555555;
+}
+
+.instructions p {
+    margin: 5px;
+}
